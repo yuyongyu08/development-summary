@@ -11,11 +11,7 @@ Node.js核心特性：
 
 ## 二、架构
 
-<div align="left">
-
-<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1) (1).png" alt=""><figcaption><p>Node.js的分层架构</p></figcaption></figure>
-
-</div>
+<div align="left"><figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption><p>Node.js的分层架构</p></figcaption></figure></div>
 
 * 应用层：提供了业务开发中直接调用各种模块的API
 * 桥：JS可以调用C/C++的关键，可以将JS传入V8，V8解析后交给libuv发起异步I/O
@@ -27,7 +23,7 @@ Node.js核心特性：
 
 ## 三、事件驱动/事件循环
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>异步IO</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption><p>异步IO</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (15).png" alt=""><figcaption><p>异步IO的具体过程</p></figcaption></figure>
 

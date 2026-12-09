@@ -20,11 +20,7 @@ description: 浏览器输入一个url发生了什么
 
 
 
-<div align="left">
-
-<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption><p>页面渲染流程</p></figcaption></figure>
-
-</div>
+<div align="left"><figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption><p>页面渲染流程</p></figcaption></figure></div>
 
 
 
@@ -40,5 +36,5 @@ description: 浏览器输入一个url发生了什么
 
 参考：
 
-* [https://developer.mozilla.org/zh-CN/docs/Web/Performance/How\_browsers\_work](https://developer.mozilla.org/zh-CN/docs/Web/Performance/How\_browsers\_work)
-* [https://developer.mozilla.org/zh-CN/docs/Web/Performance/Critical\_rendering\_path](https://developer.mozilla.org/zh-CN/docs/Web/Performance/Critical\_rendering\_path)
+* [https://developer.mozilla.org/zh-CN/docs/Web/Performance/How\_browsers\_work](https://developer.mozilla.org/zh-CN/docs/Web/Performance/How_browsers_work)
+* [https://developer.mozilla.org/zh-CN/docs/Web/Performance/Critical\_rendering\_path](https://developer.mozilla.org/zh-CN/docs/Web/Performance/Critical_rendering_path)

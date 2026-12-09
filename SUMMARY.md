@@ -7,6 +7,7 @@
 * [AI基本概念](ai/ai-ji-ben-gai-nian.md)
 * [Agent构建模式](ai/agent-gou-jian-mo-shi.md)
 * [MCP基础](ai/mcp-ji-chu.md)
+* [MCP进阶](ai/mcp-jin-jie.md)
 
 ***
 
