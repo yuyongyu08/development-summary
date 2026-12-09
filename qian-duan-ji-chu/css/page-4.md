@@ -2,11 +2,7 @@
 
 ## &#x20;一、概述
 
-<div align="left">
-
-<figure><img src="../../.gitbook/assets/image (11) (1).png" alt=""><figcaption></figcaption></figure>
-
-</div>
+<div align="left"><figure><img src="../../.gitbook/assets/image (11) (1).png" alt=""><figcaption></figcaption></figure></div>
 
 要点：
 
@@ -43,8 +39,7 @@
 
 flex-direction和flex-wrap的简写
 
-flex-flow: \<flex-direction> || \<flex-wrap>\
-
+flex-flow: \<flex-direction> || \<flex-wrap><br>
 
 ### 4.justify-content
 
@@ -77,8 +72,7 @@ flex-flow: \<flex-direction> || \<flex-wrap>\
 * space-around：自上而下间隔相等排列
 * strecth（默认值）：占满交叉轴排列
 
-![](<../../.gitbook/assets/image (7).png>)\
-
+![](<../../.gitbook/assets/image (7).png>)<br>
 
 ## 三、项目的属性
 

@@ -26,7 +26,7 @@
 
 
 
-#### 3、双线程下微信小程序的界面是如何渲染的？ <a href="#3-1-4" id="3-1-4"></a>
+#### 3、双线程下微信小程序的界面是如何渲染的？ <a href="#id-3-1-4" id="id-3-1-4"></a>
 
 在渲染层，宿主环境会把WXML转化成对应的JS对象，在逻辑层发生数据变更的时候，我们需要通过宿主环境提供的setData方法把数据从逻辑层传递到渲染层，再经过对比前后差异，把差异应用在原来的DOM树上，渲染出正确的UI界面
 
@@ -36,7 +36,7 @@
 
 <figure><img src="../.gitbook/assets/mp-tx.png" alt=""><figcaption><p>渲染层和逻辑层通信过程</p></figcaption></figure>
 
-渲染层和逻辑层的通信通过**事件驱动**的方式由**微信客户端进行中转。**具体方式：
+渲染层和逻辑层的通信通过**事件驱动**的方式由**微信客户端进行中转。**&#x5177;体方式：
 
 1. 用户通过视图层的交互触发特定的事件 event
 2. 然后 event 通过 native 中转传递给逻辑层
@@ -58,7 +58,7 @@
 参考：
 
 * [https://cloud.tencent.com/developer/article/1826156](https://cloud.tencent.com/developer/article/1826156)
-* [https://developers.weixin.qq.com/ebook?action=get\_post\_info\&volumn=1\&lang=zh\_CN\&book=miniprogram\&docid=0006a2289c8bb0bb0086ee8c056c0a](https://developers.weixin.qq.com/ebook?action=get\_post\_info\&volumn=1\&lang=zh\_CN\&book=miniprogram\&docid=0006a2289c8bb0bb0086ee8c056c0a)
-* [https://developers.weixin.qq.com/ebook?action=get\_post\_info\&volumn=1\&lang=zh\_CN\&book=miniprogram\&docid=0000286f908988db00866b85f5640a](https://developers.weixin.qq.com/ebook?action=get\_post\_info\&volumn=1\&lang=zh\_CN\&book=miniprogram\&docid=0000286f908988db00866b85f5640a)
+* [https://developers.weixin.qq.com/ebook?action=get\_post\_info\&volumn=1\&lang=zh\_CN\&book=miniprogram\&docid=0006a2289c8bb0bb0086ee8c056c0a](https://developers.weixin.qq.com/ebook?action=get_post_info\&volumn=1\&lang=zh_CN\&book=miniprogram\&docid=0006a2289c8bb0bb0086ee8c056c0a)
+* [https://developers.weixin.qq.com/ebook?action=get\_post\_info\&volumn=1\&lang=zh\_CN\&book=miniprogram\&docid=0000286f908988db00866b85f5640a](https://developers.weixin.qq.com/ebook?action=get_post_info\&volumn=1\&lang=zh_CN\&book=miniprogram\&docid=0000286f908988db00866b85f5640a)
 * [https://developers.weixin.qq.com/miniprogram/dev/framework/quickstart/framework.html](https://developers.weixin.qq.com/miniprogram/dev/framework/quickstart/framework.html)
 

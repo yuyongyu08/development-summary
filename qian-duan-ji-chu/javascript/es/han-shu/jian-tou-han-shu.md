@@ -9,7 +9,7 @@
 
 <figure><img src="../../../../.gitbook/assets/image (1) (3).png" alt=""><figcaption></figcaption></figure>
 
-箭头函数不创建自己的this，**函数体内的this继承自**<mark style="color:red;">**作用域链的上一层**</mark>** this**，在箭头函数声明时就已经确定。但**作用域上层的this如果改变，箭头函数的this也会随之变化**。
+箭头函数不创建自己的this，**函数体内的this继承自**<mark style="color:red;">**作用域链的上一层**</mark>**&#x20;this**，在箭头函数声明时就已经确定。但**作用域上层的this如果改变，箭头函数的this也会随之变化**。
 
 箭头函数作用域的上层常见有两种：
 
@@ -169,6 +169,6 @@ Uncaught ReferenceError: arguments is not defined
 
 参考：
 
-* [https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Functions/Arrow\_functions](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Functions/Arrow\_functions)
+* [https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Functions/Arrow\_functions](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
 * [https://segmentfault.com/a/1190000010981003](https://segmentfault.com/a/1190000010981003)
 

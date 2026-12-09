@@ -12,21 +12,13 @@ HTTPS = HTTP + TLS/SSL
 
 ## 二、处于计算机网络的哪一层？
 
-<div align="left">
-
-<figure><img src="../../.gitbook/assets/https.png" alt=""><figcaption><p>SSL处于HTTP和TCP中间</p></figcaption></figure>
-
-</div>
+<div align="left"><figure><img src="../../.gitbook/assets/https.png" alt=""><figcaption><p>SSL处于HTTP和TCP中间</p></figcaption></figure></div>
 
 
 
 ## 三、流程
 
-<div align="left">
-
-<figure><img src="../../.gitbook/assets/https-flow.png" alt=""><figcaption><p>通信流程</p></figcaption></figure>
-
-</div>
+<div align="left"><figure><img src="../../.gitbook/assets/https-flow.png" alt=""><figcaption><p>通信流程</p></figcaption></figure></div>
 
 涉及两种加密：
 
@@ -43,11 +35,7 @@ HTTPS = HTTP + TLS/SSL
 
 > 答：避免公钥被篡改，即[中间人攻击（MITM）](../chang-jian-wang-luo-gong-ji/mitm.md)。直接传输公钥如果被中间人拿到，中间人可以篡改，将自己的公钥发给客户端，然后用窃取的公钥和服务端通信。&#x20;
 
-<div align="left">
-
-<figure><img src="../../.gitbook/assets/MITM.png" alt=""><figcaption><p>中间人攻击</p></figcaption></figure>
-
-</div>
+<div align="left"><figure><img src="../../.gitbook/assets/MITM.png" alt=""><figcaption><p>中间人攻击</p></figcaption></figure></div>
 
 数字证书是如何做到规避MITM的？
 
@@ -59,11 +47,7 @@ HTTPS = HTTP + TLS/SSL
 
 > 答：数字证书 = 网站信息+ 网站公钥 + 数字签名
 
-<div align="left">
-
-<figure><img src="../../.gitbook/assets/image (11).png" alt=""><figcaption><p>数字证书的组成</p></figcaption></figure>
-
-</div>
+<div align="left"><figure><img src="../../.gitbook/assets/image (11).png" alt=""><figcaption><p>数字证书的组成</p></figcaption></figure></div>
 
 4. **证书中的数字签名是如何生成的？**
 
@@ -71,7 +55,7 @@ HTTPS = HTTP + TLS/SSL
 >
 > 第1步：将网站信息（域名、公钥等）进行MD5加密&#x20;
 >
-> 第2步：再用**第三方机构私钥**对MD5的结果加密**（**<mark style="color:red;">**防止中间人攻击的关键**</mark>**）**
+> 第2步：再用**第三方机构私钥**对MD5的结果加&#x5BC6;**（**<mark style="color:red;">**防止中间人攻击的关键**</mark>**）**
 
 5. **数字签名如何做到防止中间人攻击的？**
 

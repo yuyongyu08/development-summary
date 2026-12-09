@@ -35,12 +35,12 @@
 
 ### 3、缺点
 
-* **内存碎片化：**清除之后剩余的对象位置不变而导致的空闲内存不连续
-* **分配速度慢：**因为碎片化，内存分配前需要计算，大对象的分配效率会更慢
+* **内存碎片化：**&#x6E05;除之后剩余的对象位置不变而导致的空闲内存不连续
+* **分配速度慢：**&#x56E0;为碎片化，内存分配前需要计算，大对象的分配效率会更慢
 
 ### 4、解决
 
-**标记整理（Mark-Compact）算法：**标记阶段和**标记清除算法**相同；标记结束后，**标记整理算法**会将活着的对象（即不需要清理的对象）向内存的一端移动，最后清理掉边界的内存。可以有效解决**标记清除算法**的弊端。
+**标记整理（Mark-Compact）算法：**&#x6807;记阶段和**标记清除算法**相同；标记结束后，**标记整理算法**会将活着的对象（即不需要清理的对象）向内存的一端移动，最后清理掉边界的内存。可以有效解决**标记清除算法**的弊端。
 
 
 
@@ -50,5 +50,5 @@
 
 参见：
 
-* [https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Memory\_Management](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Memory\_Management)
+* [https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Memory\_Management](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Memory_Management)
 * [https://juejin.cn/post/6981588276356317214](https://juejin.cn/post/6981588276356317214)

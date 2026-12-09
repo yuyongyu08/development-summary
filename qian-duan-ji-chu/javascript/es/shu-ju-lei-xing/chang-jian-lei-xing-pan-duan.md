@@ -32,14 +32,14 @@ const types = {
 
 **总结：**
 
-* **`Object.prototype.toString.call`**是通用判断方法（万金油😂），可以作为兜底方案
+* **`Object.prototype.toString.call`**&#x662F;通用判断方法（万金油😂），可以作为兜底方案
 * 其他推荐判断方式：
-  * 基本数据类型（除了null）、BigInt ：用 **`type of`**判断
-  * null：用**`Object.prototype.toString.call`**判断
-  * 函数：优先用**`type of`**
-  * Array：优先使用**`Array.isArray`**
-  * Object：精准判断用**`Object.prototype.toString.call`**
-  * Map、WeakMap、Set、WeakSet：优先使用**`instanceof`**
+  * 基本数据类型（除了null）、BigInt ：用 **`type of`**&#x5224;断
+  * null：&#x7528;**`Object.prototype.toString.call`**&#x5224;断
+  * 函数：优先&#x7528;**`type of`**
+  * Array：优先使&#x7528;**`Array.isArray`**
+  * Object：精准判断&#x7528;**`Object.prototype.toString.call`**
+  * Map、WeakMap、Set、WeakSet：优先使&#x7528;**`instanceof`**
 
 
 

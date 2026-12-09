@@ -1,6 +1,15 @@
 # Table of contents
 
 * [学海无涯](README.md)
+
+## AI
+
+* [AI基本概念](ai/ai-ji-ben-gai-nian.md)
+* [Agent构建模式](ai/agent-gou-jian-mo-shi.md)
+* [MCP基础](ai/mcp-ji-chu.md)
+
+***
+
 * [前端基础](qian-duan-ji-chu/README.md)
   * [HTML](qian-duan-ji-chu/html/README.md)
     * [语义化标签](qian-duan-ji-chu/html/yu-yi-hua-biao-qian.md)
@@ -79,6 +88,7 @@
     * [XMLHttpRequest](qian-duan-ji-chu/web-api/xmlhttprequest.md)
     * [WebSocket](qian-duan-ji-chu/web-api/websocket.md)
     * [IntersectionObserver](qian-duan-ji-chu/web-api/intersectionobserver.md)
+  * [Agent 开发](qian-duan-ji-chu/agent-kai-fa.md)
 * [前端框架](qian-duan-kuang-jia/README.md)
   * [Vue](qian-duan-kuang-jia/vue/README.md)
     * [2.0](qian-duan-kuang-jia/vue/2.0/README.md)
